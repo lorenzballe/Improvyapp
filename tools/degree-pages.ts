@@ -457,9 +457,7 @@ function page(opts: {
 <meta name="apple-itunes-app" content="app-id=6775236759">
 <link rel="icon" type="image/png" href="${opts.up}favicon.png">
 <link rel="apple-touch-icon" href="${opts.up}apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Lexend:wght@400..900&display=swap">
+<link rel="stylesheet" href="${opts.up}fonts/fonts.css">
 <link rel="stylesheet" href="${opts.up}${STYLESHEET}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 </head>
