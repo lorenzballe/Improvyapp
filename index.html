@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#06030c" />
+    <!-- The plain-HTML page inside #root is for crawlers and for browsers
+         without JavaScript. Everyone else would see it flash, white, for the
+         moment before React replaces it — so with JavaScript it stays hidden,
+         on the site's own dark background, and shows after 4 s only if the
+         app never started. -->
+    <script>document.documentElement.classList.add("js")</script>
+    <style>
+      html, body { background: #06030c; }
+      .js .seo-fallback { visibility: hidden; animation: seo-fallback-show 0s 4s forwards; }
+      @keyframes seo-fallback-show { to { visibility: visible; } }
+    </style>
 
     <title>Improvy</title>
     <meta
@@ -54,7 +65,7 @@
          React replaces all of it on the first render, and it says nothing the
          rendered page does not: it is the same page, in plain HTML. -->
     <div id="root">
-      <main style="max-width:720px;margin:0 auto;padding:48px 16px;color:#e4e4e7;font-family:system-ui,sans-serif;line-height:1.6">
+      <main class="seo-fallback" style="max-width:720px;margin:0 auto;padding:48px 16px;color:#e4e4e7;font-family:system-ui,sans-serif;line-height:1.6">
         <img src="images/improvy-app-icon.png" alt="Improvy logo" width="96" height="96" style="border-radius:22%" />
         <h1>Improvy — train your mind to improvise, visualize, compose and transpose in every key</h1>
         <p>
